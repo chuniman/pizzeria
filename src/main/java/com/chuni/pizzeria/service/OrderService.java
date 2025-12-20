@@ -28,5 +28,9 @@ public class OrderService {
         return orderRepository.getOrdersBefore(date);
     }
 
+    public boolean deleteOrder(Long id){
+        return orderRepository.deleteOrder(id);
+    }
+
 
     }

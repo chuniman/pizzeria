@@ -32,4 +32,10 @@ public class OrderController {
         return ResponseEntity.ok(orderService.getOrdersBefore(date));
     }
 
+    @DeleteMapping("/{id}")
+    public ResponseEntity<?> deleteOrder(@PathVariable Long id) {
+        return ResponseEntity.ok(orderService.deleteOrder(id)+", se borro la order con id: "+ id);
+
+    }
+
 }

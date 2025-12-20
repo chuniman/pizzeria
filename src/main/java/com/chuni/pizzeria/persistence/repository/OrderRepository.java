@@ -67,4 +67,10 @@ public class OrderRepository {
         return orderDao.findAllByOrderDateBefore(date);
     }
 
+    public boolean deleteOrder(Long id){
+        orderDao.deleteById(id);
+        return true;
+        //Podria poner algo como false si hay errores o un try an catch pero es una prueba esto
+    }
+
 }
